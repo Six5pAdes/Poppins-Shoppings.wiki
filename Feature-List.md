@@ -6,6 +6,8 @@
 ## 2. Reviews
 * Logged-in users can create, view, edit, and delete reviews.
 
+***
+
 # Feature List for Future
 ## 3. Favorites/Wishlist
 * Logged-in users can add and delete products to a wishlist.
