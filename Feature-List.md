@@ -3,8 +3,8 @@
 * Logged-in users can create, view, edit, and delete their products.
 * Logged-in users can view all products available on the site.
 
-## 2. Comments
-* Logged-in users can create, view, edit, and delete comments.
+## 2. Reviews
+* Logged-in users can create, view, edit, and delete reviews.
 
 ## 3. Favorites/Wishlist
 * Logged-in users can add and delete products to a wishlist.
