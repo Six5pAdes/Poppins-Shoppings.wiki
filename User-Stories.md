@@ -16,7 +16,7 @@
     * I would like to enter my email and password on laid-out form.
     * I would like the website to log me in upon completing the log-in form.
       * So that I can seamlessly access the site's functionality
-  * When I enter invalid data on the log-up form:
+  * When I enter invalid data:
     * I would like the website to inform me of the validations I failed to pass and repopulate the form with my valid entries (except my password).
       * So that I can try again without needing to refill forms I entered valid data into.
 
@@ -29,56 +29,56 @@
 ### Log Out
 * As a logged-in user, I want to log out via an easy-to-find log-out button on the navigation bar.
   * While on any page of the site:
-    * I can log out of my account and be redirected to the landing page.
+    * I can log out of my account and be redirected to the landing page (details tbd).
       * So that I can easily log out to keep my information secure.
 
-## 1. FauxTweets
-### Create FauxTweets
-As a logged in user, I want to be able to post new FauxTweets.
-When I'm on the /new-fauxtweet page:
-I can write and submit a new FauxTweet.
-So that I can share my thoughts and memes with my friends.
-Viewing FauxTweets
-As a logged in or logged out user, I want to be able to view a selection of the most recent FauxTweets.
+## 1. Products
+### Create Products
+* As a logged-in user, I want to be able to create a new product.
+  * When I'm on the /new page:
+    * I can fill out and submit a form to create a new FauxTweet.
+  * When I enter invalid data:
+    * I would like the website to inform me of the validations I failed to pass and repopulate the form with my valid entries.
 
-When I'm on the /fauxtweets page:
-I can view the ten most recently posted FauxTweets.
-So that I can read and interact with the thoughts and memes of my friends.
-As a logged in or logged out user, I want to be able to view a specific FauxTweet and its associated FauxComments and FauxLikes.
+### Viewing Products
+* As a logged-in or logged-out user, I want to view all available products.
+* As a logged-in or logged-out user, I want to view a specific product and its associated comments.
+  * When I'm on the /products/:id page:
+    * I can view its content as well as the associated comments.
+      * So that I can decide whether or not I want to purchase the item.
 
-When I'm on the /fauxtweets/:id page:
-I can view the content of the FauxTweet, as well as the associated FauxComments and FauxLikes.
-So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the FauxComments.
-Updating FauxTweets
-As a logged in user, I want to be able to edit my FauxTweets by clicking an Edit button associated with the FauxTweet anywhere that FauxTweet appears.
-When I'm on the /fauxtweets, /fauxtweets/:id, or /users/:id/fauxtweets pages:
-I can click "Edit" to make permanent changes to FauxTweets I have posted.
-So that I can fix any errors I make in my FauxTweets.
-Deleting FauxTweets
-As a logged in user, I want to be able to delete my FauxTweets by clicking a Delete button associated with the FauxTweet anywhere that FauxTweet appears.
-When I'm on the /fauxtweets, /fauxtweets/:id, or /users/:id/fauxtweets pages:
-I can click "Delete" to permanently delete a FauxTweet I have posted.
-So that when I realize I shouldn't have publicly said something, I can easily remove it.
+### Updating Products
+* As a logged-in user, I want to be able to edit my products by clicking an Edit button associated with the product anywhere that product appears.
+  * When I'm on the /products, /products/:id, or /users/:id/products pages:
+    * I can click "Edit" to make changes to the product(s) I posted.
+      * So that I can fix any errors I made.
 
-### 2. Comments
-Create Comments
-As a logged in user, I want to be able to post new comments.
-When I'm on the /fauxtweets page:
-I should be able to click on the "create comment" button.
-I can write and submit a new comment on a FauxTweet.
-So that I can share my comments with my friends about that FauxTweet.
-Viewing Comments
-As a logged in or logged out user, I want to be able to view a selection of the most recent comments on a FauxTweet.
-When I'm on the /fauxtweets page:
-I can view the ten most recently posted comments.
-So that I can read and interact with the thoughts and memes of my friends.
-Updating Comments
-As a logged in user, I want to be able to edit my comments by clicking an Edit button associated with the FauxTweet.
-When I'm on the /fauxtweets/:id, or /users/:id/fauxtweets pages:
-I can click "Edit" to make permanent changes to comments that I have posted.
-So that I can fix any errors I make in my comments.
-Deleting Comments
-As a logged in user, I want to be able to delete my comments by clicking a Delete button associated with the FauxTweet.
-When I'm on the /fauxtweets/:id, or /users/:id/fauxtweets pages:
-I can click "Delete" to permanently delete a Comment I have posted.
-So that when I realize I shouldn't have publicly said something, I can easily remove it.
+### Deleting Products
+* As a logged-in user, I want to be able to delete my products by clicking a Delete button associated with the product anywhere that FauxTweet appears.
+  * When I'm on the /products, /products/:id, or /users/:id/products pages:
+    * I can click "Delete" to permanently delete a product I have posted.
+
+## 2. Comments
+### Create Comments
+* As a logged-in user, I want to be able to post new comments.
+  * When I'm on the /products/:id page:
+    * I should be able to click a "create comment" button.
+    * I can write and submit a new comment on a product.
+      * So that I can share my comments about that product.
+
+### Viewing Comments
+* As a logged-in or logged-out user, I want to view a selection of the most recent comments on a product.
+  * When I'm on the product page:
+    * I can view the ten most recently posted comments.
+
+### Updating Comments
+* As a logged-in user, I want to be able to edit my comments by clicking an Edit button associated with the product.
+  * When I'm on the product page:
+    * I can click "Edit" to make changes to the comment(s) that I posted.
+      * So that I can fix any errors I make in my comments.
+
+### Deleting Comments
+* As a logged-in user, I want to be able to delete my comments by clicking a Delete button associated with the product.
+  * When I'm on the product pages:
+    * I can click "Delete" to permanently delete a comment that I posted.
+      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
