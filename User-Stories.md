@@ -58,27 +58,26 @@
   * When I'm on the /products, /products/:id, or /users/:id/products pages:
     * I can click "Delete" to permanently delete a product I have posted.
 
-## 2. Comments
-### Create Comments
-* As a logged-in user, I want to be able to post new comments.
+## 2. Reviews
+### Create Reviews
+* As a logged-in user, I want to be able to post new reviews.
   * When I'm on the /products/:id page:
-    * I should be able to click a "create comment" button.
-    * I can write and submit a new comment on a product.
-      * So that I can share my comments about that product.
+    * I should be able to click a "create reviews" button.
+    * I can write and submit a new review on a product.
+      * So that I can share my reviews about that product.
 
-### Viewing Comments
-* As a logged-in or logged-out user, I want to view a selection of the most recent comments on a product.
+### Viewing Reviews
+* As a logged-in or logged-out user, I want to view a selection of the most recent reviews on a product.
   * When I'm on the product page:
-    * I can view the ten most recently posted comments.
+    * I can view the ten most recently posted reviews.
 
-### Updating Comments
-* As a logged-in user, I want to be able to edit my comments by clicking an Edit button associated with the product.
+### Updating Reviews
+* As a logged-in user, I want to be able to edit my reviews by clicking an Edit button associated with the product.
   * When I'm on the product page:
-    * I can click "Edit" to make changes to the comment(s) that I posted.
-      * So that I can fix any errors I make in my comments.
+    * I can click "Edit" to make changes to the review(s) that I posted.
+      * So that I can fix any errors I make in my reviews.
 
-### Deleting Comments
-* As a logged-in user, I want to be able to delete my comments by clicking a Delete button associated with the product.
+### Deleting Reviews
+* As a logged-in user, I want to be able to delete my reviews by clicking a Delete button associated with the product.
   * When I'm on the product pages:
-    * I can click "Delete" to permanently delete a comment that I posted.
-      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+    * I can click "Delete" to permanently delete a review that I posted.
