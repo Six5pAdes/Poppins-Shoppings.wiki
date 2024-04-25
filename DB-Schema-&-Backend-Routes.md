@@ -1,5 +1,5 @@
 # First Two Features DB
-![Poppins Shoppings DataBase](https://github.com/Six5pAdes/Poppins-Shoppins/assets/138395132/87008c93-dc54-40bd-94d0-c7b52922265e)
+![Poppins Shoppings DataBase (1)](https://github.com/Six5pAdes/Poppins-Shoppings/assets/138395132/11eac442-8f77-4925-bc59-100e83bc1e90)
 
 `users`
   * id integer [primary key]
@@ -26,6 +26,7 @@
   * user_id integer
   * product_id integer
   * body text
+  * rating integer
   * created_at timestamp
   * updated_at timestamp
 
