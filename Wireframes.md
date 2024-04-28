@@ -1,4 +1,6 @@
 * https://github.com/Six5pAdes/Poppins-Shoppins/assets/138395132/a33de723-f22a-46d1-8e24-cd303af07008
+***
+*(Wireframe no longer in use)
 
 # Landing Page
 ![Landing Page](https://github.com/Six5pAdes/Poppins-Shoppins/assets/138395132/5e15eb8e-f96a-445b-bb6a-2c1da5cf353e)
