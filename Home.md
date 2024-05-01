@@ -1,3 +1,6 @@
 Welcome to the wiki of Poppins's Shoppings!
 
-![1_o4syQ6kk6AuKzqTTP8iI7g](https://github.com/Six5pAdes/Poppins-Shoppings/assets/138395132/f4a95e2a-bb32-49ed-bf05-2303c46ebba9)
+* [DB, Backend](https://github.com/Six5pAdes/Poppins-Shoppings/wiki/DB-Schema-&-Backend-Routes)
+* [All Features](https://github.com/Six5pAdes/Poppins-Shoppings/wiki/Feature-List)
+* [User Stories](https://github.com/Six5pAdes/Poppins-Shoppings/wiki/User-Stories)
+* [Wireframe](https://github.com/Six5pAdes/Poppins-Shoppings/wiki/Wireframes)
