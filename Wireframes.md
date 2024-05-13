@@ -13,7 +13,7 @@
 ![Review Form](https://github.com/Six5pAdes/Poppins-Shoppins/assets/138395132/c477d1c3-74ec-44a1-9994-14fea352a03e)
 
 # Other
-![Profile Page](https://github.com/Six5pAdes/Poppins-Shoppins/assets/138395132/645616d0-2709-495b-9976-ab0f71acc85a)
+![Untitled drawing](https://github.com/Six5pAdes/Poppins-Shoppings/assets/138395132/0a627b82-0d73-43c7-b7ae-fd1a9c1118f9)
 
 ***
 
